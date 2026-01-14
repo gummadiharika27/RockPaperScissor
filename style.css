@@ -1,0 +1,55 @@
+body {
+  background: #0f0f0f;
+  color: white;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game {
+  width: 360px;
+  text-align: center;
+}
+
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.choices button {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid white;
+  background: transparent;
+  font-size: 30px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.choices button:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.moves {
+  margin: 10px 0;
+}
+
+.score {
+  margin-top: 10px;
+}
+
+.buttons button {
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
